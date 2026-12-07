@@ -1,0 +1,279 @@
+
+/* AI ORIGIN - Main Website Design */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #101326;
+  color: #f4f3fa;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 80% 35%, #34216a 0%, transparent 35%),
+    linear-gradient(135deg, #101326, #17152e);
+}
+
+/* Navigation */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 9%;
+  border-bottom: 1px solid #34304d;
+}
+
+.navbar h2 {
+  font-size: 25px;
+  letter-spacing: 2px;
+}
+
+.navbar h2 span {
+  color: #22d3ee;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #f4f3fa;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #22d3ee;
+}
+
+/* Home Page */
+
+.hero-section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 110px 30px 80px;
+}
+
+.small-heading {
+  color: #22d3ee;
+  letter-spacing: 5px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.hero-section h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.hero-section h1 span {
+  color: #9b7aff;
+}
+
+.description {
+  color: #b9b8cb;
+  max-width: 570px;
+  line-height: 1.8;
+  margin-top: 25px;
+  font-size: 17px;
+}
+
+.explore-button {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 15px 30px;
+  background: #7047eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.explore-button:hover {
+  background: #22d3ee;
+  color: #101326;
+  transform: translateY(-3px);
+}
+
+/* Information Cards */
+
+.hero-info {
+  display: flex;
+  gap: 80px;
+  margin-top: 90px;
+  flex-wrap: wrap;
+}
+
+.hero-info h3 {
+  color: #22d3ee;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.hero-info p {
+  color: #b9b8cb;
+  font-size: 14px;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #34304d;
+  color: #9998ad;
+  font-size: 13px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 20px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .hero-section {
+    padding: 75px 22px;
+  }
+
+  .hero-info {
+    gap: 35px;
+  }
+}
+
+/* Origins and Impact Pages */
+
+.content-section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 80px 30px;
+  min-height: 75vh;
+}
+
+.content-section h1 {
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.content-section h1 span {
+  color: #9b7aff;
+}
+
+.info-card {
+  background: rgba(112, 71, 235, 0.10);
+  border: 1px solid #49406c;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+.info-card:hover {
+  border-color: #22d3ee;
+  transform: translateY(-4px);
+}
+
+.info-card h2 {
+  color: #22d3ee;
+  margin-bottom: 12px;
+}
+
+.info-card p {
+  color: #b9b8cb;
+  line-height: 1.8;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5px 20px;
+}
+
+@media (max-width: 600px) {
+  .impact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Home Page AI Image */
+
+.home-image {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: 380px;
+  object-fit: cover;
+  margin: 45px auto 0;
+  border-radius: 15px;
+  border: 1px solid #49406c;
+  box-shadow: 0 10px 35px rgba(34, 211, 238, 0.12);
+}
+
+/* Origins Page Images */
+
+.history-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.history-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #49406c;
+}
+
+.history-images p {
+  color: #b9b8cb;
+  margin-top: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .history-images {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Impact Page Images */
+
+.impact-card > img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px 12px 0 0;
+}
+
+.impact-card .info-card {
+  margin-top: 0;
+  height: 100%;
+  border-radius: 0 0 12px 12px;
+}
+
+.impact-card {
+  display: flex;
+  flex-direction: column;
+}
